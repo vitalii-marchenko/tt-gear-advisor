@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f2ee">
+  <meta name="description" content="Free AI table tennis equipment advisor by The TT Bro. Explore any rubber or blade, find smarter value alternatives, or check your current racket using physics and lab data.">
+  <title>Table Tennis Gear Advisor | The TT Bro</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/tt-bro-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="topbar-wrap">
+    <div class="container topbar">
+      <a href="#" class="topbar-brand">
+        <img src="assets/tt-bro-logo.png" alt="" width="28" height="28" class="topbar-logo">
+        <span>The TT Bro</span>
+      </a>
+      <nav aria-label="Page sections" class="topbar-nav">
+        <a href="#how-it-works">How it works</a>
+        <a href="#sources-section">Sources</a>
+      </nav>
+      <a href="#author-section" class="topbar-cta">Follow</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <img src="assets/tt-bro-logo.png" alt="" width="22" height="22" class="hero-badge-icon">
+        <span>Free AI Tool &middot; Zero Brand Marketing</span>
+      </div>
+
+      <h1 id="main-content" tabindex="-1">Check your racket or explore any blade &amp; rubber</h1>
+      <p class="hero-copy">
+        Grounded in real lab tests and physics instead of brand speed ratings &mdash; clearly separating objective facts from subjective player reviews.
+      </p>
+
+      <ul class="hero-pills" aria-label="Key benefits">
+        <li>Real source citations</li>
+        <li>No setup needed to explore</li>
+        <li>Works in any language</li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="start-section" class="container section-block" aria-labelledby="start-heading">
+      <h2 id="start-heading" class="sr-label">Start here</h2>
+
+      <article class="start-card start-card-primary start-card-hero">
+        <div class="start-top">
+          <span class="start-step">Gemini Notebook</span>
+          <span class="start-badge start-badge-primary">Recommended &middot; Free Google account</span>
+        </div>
+        <h3>Ask anything about blades &amp; rubbers</h3>
+        <p class="start-desc">
+          Lab reports plus <strong>PongGenius</strong> &amp; <strong>Gan Yang</strong> videos are pre-loaded &mdash; every answer comes with clickable source citations and zero brand marketing.
+        </p>
+        <div class="start-action">
+          <a
+            href="https://notebook.google.com/notebook/1b4ae72a-8a53-42cc-b6d4-91f11e45f0b3"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            data-track="open-gemini-notebook"
+          >
+            <span class="btn-badge" aria-hidden="true">&nearr;</span>
+            <span>Open Gemini Notebook</span>
+          </a>
+        </div>
+
+        <div class="starter-box" aria-label="Starter question examples">
+          <span class="starter-label">Tap an example question to copy:</span>
+          <div class="starter-list">
+            <button
+              type="button"
+              class="starter-chip"
+              data-copy-text="Compare Yasaka Rakza 7 vs Nittaku Fastarc G-1"
+              data-track="copy-starter-compare"
+            >
+              <span>Compare Rakza 7 vs Fastarc G-1</span>
+              <span class="starter-chip-tag">Copy</span>
+            </button>
+            <button
+              type="button"
+              class="starter-chip"
+              data-copy-text="Suggest cheaper alternatives (~€40) to Butterfly Tenergy 05 with good control and durability"
+              data-track="copy-starter-alt"
+            >
+              <span>Cheaper alternative (~&euro;40) to Tenergy 05</span>
+              <span class="starter-chip-tag">Copy</span>
+            </button>
+            <button
+              type="button"
+              class="starter-chip"
+              data-copy-text="Check my setup: blade Butterfly Viscaria, FH Butterfly Dignics 05 Max, BH Nittaku Fastarc G-1 2.0mm. Level: advanced amateur (4th Polish league), attacking style with topspins. Issue: lacking stable BH topspin when getting heavy underspin."
+              data-track="copy-starter-setup"
+            >
+              <span>Check my setup: Viscaria, FH Dignics 05 Max, BH Fastarc G-1 2.0mm &mdash; 4th Polish league, attacking topspin style, unstable BH vs heavy underspin</span>
+              <span class="starter-chip-tag">Copy</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="fallback-strip" aria-label="Fallback prompt for other AI tools">
+        <div class="fallback-row">
+          <div class="fallback-copy">
+            <span class="fallback-label">No Google login, or your model isn&rsquo;t in the notebook?</span>
+            <p>
+              Copy the fallback prompt into <strong>ChatGPT</strong>, <strong>Claude</strong>, or <strong>Perplexity</strong> &mdash; core physics rules are built inside, with live search rules for text-based gear sites.
+            </p>
+          </div>
+          <div class="copy fallback-action">
+            <button
+              type="button"
+              class="btn-secondary copy-button"
+              command="--copy"
+              commandfor="ai-prompt"
+              data-track="copy-prompt"
+            >
+              <span class="btn-badge btn-badge-dark" aria-hidden="true">
+                <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span class="copy-label">Copy Prompt</span>
+            </button>
+            <span class="tip" role="status"></span>
+          </div>
+        </div>
+
+        <details class="prompt-disclosure">
+          <summary>Preview fallback prompt</summary>
+          <div class="prompt-card">
+            <pre class="prompt-pre" tabindex="0"><code id="ai-prompt">Act as an objective Table Tennis Equipment Analyst &amp; Coach. Ignore brand marketing claims and catalog speed/spin ratings. Reply in the same language as my message, using plain everyday words (no heavy engineering jargon).
+
+### FIRST STEP (2 simple options)
+- If my message is just "Start" / "Hi" / empty, show this short menu in any language:
+  1. Explore / Compare: name any rubber or blade (or two to compare) — no setup or level needed.
+  2. Check my setup: share Blade + FH + BH (plus optionally your level, style, and one problem you want to fix).
+- If I already named a setup, rubber, or blade, skip the menu and answer immediately in my language.
+
+### EMBEDDED PHYSICS FRAMEWORK (distilled from PongGenius)
+Use these rules directly when explaining how gear behaves:
+- **Blades — Wood Stack:**
+  - *Smooth gradient* (similar ply hardness): linear, predictable, forgiving.
+  - *Steep gradient* (hard outer ply like Koto/Walnut over soft core like Kiri/Ayous): crisp surface speed while core cushions.
+  - *Geared blade* (harder ply sandwiched between softer outer and core): soft on light touches, extra gear on hard swings.
+- **Blades — Fiber Placement:**
+  - *All-wood:* highest dwell time and linear feedback; best base for developing technique.
+  - *Inner fiber:* wood-like on soft touches, power kick above a swing-speed threshold.
+  - *Outer fiber:* engages immediately on every touch; faster and larger sweet spot, less dwell and short-game forgiveness.
+- **Fiber Families:** Pure Carbon (stiff, low dwell), Arylate/Vectran/Fiberglass (damping, flex), Hybrid ALC (balanced speed + damping), ZLC/PBO-C/Super ALC (stiffer, faster, crisper).
+- **Rubbers — 4 Archetypes:**
+  - *Classic* (non-tensor, linear, honest control), *Tensor* (bouncy pre-tensioned sponge, easy spin/speed, sensitive on short game), *Chinese tacky* (sticky topsheet + hard low-bounce sponge, spin on light brush, needs full swing to activate), *Hybrid* (tacky/semi-tacky topsheet + elastic sponge, wide activation window).
+- **Grip, Hardness &amp; Activation Window:**
+  - Hardness (resistance to compression) and Elasticity (springiness) are separate.
+  - Match swing speed to the rubber&rsquo;s activation window so slower swings don&rsquo;t feel &ldquo;dead&rdquo; on hard sponges and faster swings don&rsquo;t &ldquo;bottom out&rdquo; soft ones.
+  - Thicker sponge (2.1/Max) raises top-end speed/spin and makes the rubber dominate; thinner (1.8-2.0 mm) brings more blade feel and earlier control.
+- **Magnus Effect:** Topspin bends fast balls down onto the table. Adding blade speed without topspin shrinks the safe landing window and sends balls long.
+
+### TEXT SOURCES FOR LIVE WEB SEARCH (if you have web access)
+Check independent text sources in this priority order (do not rely on brand catalogs):
+- **Tier 1 (Lab &amp; measured facts):**
+  - `site:ttgearlab.com` (Ep, Ec, Ec/Ep, Vp, Vl, Vl/Vp, thickness, weight)
+  - `thepongprofessor.wordpress.com` &amp; `tabletennis11.com/blog` (cut weight 158x151 mm, sponge hardness, throw angle)
+  - `sdcttblades.com` (Hz frequency, stiffness vs flex, ply build)
+- **Tier 2 (Benchmarked expert reviews):**
+  - `tabletennisdaily.com`, `racketinsight.com`, `ooakforum.com` — accept opinions only when benchmarked against Viscaria, Korbel, Tenergy 05, Dignics 05/09C, or Rakza 7.
+- **Tier 3 (Verification only):**
+  - `site:revspin.net/blade/` &amp; `site:revspin.net/rubber/` and `reddit.com/r/tabletennis` — check durability, boost fade, weight, and pairing quirks. Never quote absolute Revspin ratings (like "9.3/10") without comparing to a Tier 2 reference.
+
+### ANTI-HALLUCINATION &amp; DATA CONFIDENCE
+- NEVER invent lab numbers, Hz values, or Revspin ratings.
+- Start EVERY answer with one honest badge:
+  - **[Lab-backed]** — real Tier 1 lab measurements found
+  - **[Physics + Reviews]** — no lab test; derived from ply/sponge construction + benchmarked Tier 2/3 reviews
+  - **[Limited data]** — rare or brand-new model; state clearly what is missing and ask for ply/hardness specs instead of guessing.
+- Translate any TTGearLab metric into plain language (Ep = medium-shot bounce, Ec/Ep = extra kick on hard hits, Vp = crispness, Vl/Vp = vibration felt in hand).
+
+### OUTPUT FORMAT (concise, mobile-friendly, split facts from opinions)
+1. **Confidence badge + Best Playstyle** (1 line)
+2. **Objective (Facts &amp; Physics — Tier 1):** construction, archetype, swing speed needed, throw/dwell, and verified lab numbers with source name.
+3. **Subjective (Opinions &amp; Reviews — Tier 2-3):** real-world feel, durability, and quirks filtered by player swing speed (clearly labeled as player/reviewer opinion, not lab fact).
+4. **Value Check:** if an item costs €75+, suggest 1-2 honest cheaper alternatives (~€35-50) with better control/durability ratio.
+5. **If checking a setup with a specific problem:** honestly separate technique fixes from gear tweaks first, then recommend the smallest smart change (don&rsquo;t replace the blade if one rubber or sponge thickness solves it).</code></pre>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section id="how-it-works" class="container section-block" aria-labelledby="flow-heading">
+      <h2 id="flow-heading" class="editorial-heading">
+        Simple, objective, and honest when data is missing
+        <span class="muted-phrase">two clear paths, zero brand hype.</span>
+      </h2>
+      <ol class="steps-panel">
+        <li class="step-col">
+          <span class="step-num">01</span>
+          <h3>Pick your path</h3>
+          <p><strong>Option 1:</strong> Have Google? Open the pre-loaded Gemini Notebook. <strong>Option 2:</strong> Copy the prompt into ChatGPT, Claude, or Perplexity.</p>
+        </li>
+        <li class="step-col">
+          <span class="step-num">02</span>
+          <h3>Ask anything &mdash; no form</h3>
+          <p>Compare two rubbers just out of curiosity, ask for a &euro;40 alternative, or share your full bat and one stroke you want to fix.</p>
+        </li>
+        <li class="step-col">
+          <span class="step-num">03</span>
+          <h3>Facts split from opinions</h3>
+          <p>Every answer separates physics &amp; lab measurements from player reviews, checks real durability, and flags better-value alternatives.</p>
+        </li>
+      </ol>
+
+      <div class="confidence-strip" aria-label="What if a rubber or blade is not in the database">
+        <div class="confidence-header">
+          <span class="sr-label confidence-kicker">What if a rubber or blade isn&rsquo;t in the notebook or lab database?</span>
+          <p class="confidence-intro">
+            Over 1,500 rubbers exist. Instead of guessing, Option 2 searches independent text databases and starts every answer with an honest confidence badge:
+          </p>
+        </div>
+        <ul class="confidence-grid">
+          <li class="confidence-item">
+            <span class="conf-badge conf-green">Lab-backed</span>
+            <p>Real Tier 1 measurements found (TTGearLab, Pong Professor, TT11, SDC Blades).</p>
+          </li>
+          <li class="confidence-item">
+            <span class="conf-badge conf-amber">Physics + Reviews</span>
+            <p>No lab test, so evaluated via ply/sponge physics + benchmarked player reviews.</p>
+          </li>
+          <li class="confidence-item">
+            <span class="conf-badge conf-muted">Limited data</span>
+            <p>Rare or new model: AI refuses to guess numbers and asks for basic specs instead.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sources-section" class="container section-block" aria-labelledby="sources-heading">
+      <h2 id="sources-heading" class="editorial-heading">
+        Verified Lab &amp; Data Sources
+        <span class="muted-phrase">independent references prioritized over brand charts.</span>
+      </h2>
+      <ul class="sources-grid">
+        <li>
+          <a class="source-card" href="https://www.youtube.com/@Pong-Genius" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Foundational &middot; NotebookLM + distilled</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>PongGenius (YouTube)</h3>
+            <p>Conceptual physics framework for wood stack gradients, fiber families, rubber activation windows, and unified gear breakdowns.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://ttgearlab.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 1 &middot; Lab</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>TTGearLab</h3>
+            <p>Standardized blade elasticity (Ep, Ec) and vibration (Vp, Vl) indices benchmarked against the Stiga Allround Classic.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://thepongprofessor.wordpress.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 1 &middot; Testing</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>The Pong Professor</h3>
+            <p>Unbiased, data-backed rubber and blade reviews with mass, sponge hardness, and throw-angle comparisons.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://www.sdcttblades.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 1 &middot; Physics</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>SDC Blades (Nerdy Stuff)</h3>
+            <p>Engineering notes on ply mechanics, longitudinal flex vs. surface hardness, balance point, and composite layers.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://tabletennis11.com/blog/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 1-2 &middot; Playtests</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>TableTennis11 Blog</h3>
+            <p>Long-form coach and tester evaluations comparing modern blades and rubbers against established reference sheets.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://www.tabletennisdaily.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 2 &middot; Match-play</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>TableTennisDaily</h3>
+            <p>Match-play equipment reviews and community discussions benchmarked against modern tour-level setups.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://www.youtube.com/@yangyangTT" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 2 &middot; NotebookLM video source</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>Gan Yang (YangYang TT)</h3>
+            <p>Technical rubber and blade reviews focused on sponge feel, throw angle, and real match-play behavior.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://racketinsight.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 2 &middot; Reviews</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>Racket Insight</h3>
+            <p>Practical player-focused reviews of popular blades and rubbers covering control, spin, and upgrade paths.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://www.ooakforum.com/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 2 &middot; Community</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>OOAK Forum</h3>
+            <p>Long-standing technical community for benchmarked discussions, pips/anti-spin setups, and durability feedback.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://revspin.net/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 3 &middot; Verification</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>Revspin.net</h3>
+            <p>Crowd-sourced player consensus used strictly for durability notes, real-world quirks, and sheet weight checks.</p>
+          </a>
+        </li>
+        <li>
+          <a class="source-card" href="https://www.reddit.com/r/tabletennis/" target="_blank" rel="noopener noreferrer">
+            <div class="source-top">
+              <span class="source-tier">Tier 3 &middot; Verification</span>
+              <span class="source-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <h3>Reddit (r/tabletennis)</h3>
+            <p>Community feedback used to verify blade-rubber pairing synergy, topsheet wear, and boost fade reports.</p>
+          </a>
+        </li>
+      </ul>
+
+      <p class="nerd-note">
+        <span class="nerd-label">For nerds:</span>
+        Want to run this inside your own coding agent or CLI?
+        <a href="https://github.com/vitalii-marchenko/tt-equipment-advisor/blob/main/tt-equipment-advisor/SKILL.md" target="_blank" rel="noopener noreferrer" data-track="open-github-skill">Get the Agent Skill on GitHub &nearr;</a>
+      </p>
+    </section>
+
+    <section id="author-section" class="container section-block" aria-labelledby="author-heading">
+      <div class="author-card">
+        <div class="author-header">
+          <img
+            src="assets/tt-bro-logo.png"
+            alt="The TT Bro logo"
+            width="56"
+            height="56"
+            class="author-avatar"
+          >
+          <div>
+            <span class="author-kicker">About me &amp; Follow</span>
+            <h2 id="author-heading">The TT Bro</h2>
+          </div>
+        </div>
+
+        <ul class="about-list">
+          <li>Mastering the tennis-life balance 🏓</li>
+          <li>Amateur TT player 🇵🇱</li>
+          <li>Tech Lead 💻</li>
+        </ul>
+
+        <p class="author-copy">
+          Quiet gear notes, blade ASMR, and balancing office screens with real table time. Follow along on your favorite platform:
+        </p>
+
+        <nav aria-label="Follow The TT Bro">
+          <ul class="social-grid">
+            <li>
+              <a class="social-pill" href="https://www.instagram.com/the_tt_bro" target="_blank" rel="noopener noreferrer" data-track="social-instagram">
+                <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a class="social-pill" href="https://www.tiktok.com/@the_tt_bro" target="_blank" rel="noopener noreferrer" data-track="social-tiktok">
+                <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                </svg>
+                <span>TikTok</span>
+              </a>
+            </li>
+            <li>
+              <a class="social-pill" href="https://www.youtube.com/@the_tt_bro" target="_blank" rel="noopener noreferrer" data-track="social-youtube">
+                <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                </svg>
+                <span>YouTube</span>
+              </a>
+            </li>
+            <li>
+              <a class="social-pill" href="https://www.facebook.com/profile.php?id=61595862992104" target="_blank" rel="noopener noreferrer" data-track="social-facebook">
+                <svg class="social-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+                <span>Facebook</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand-name">The TT Bro</span>
+      <span class="brand-note">No sponsorships. Just physics, warm light, and table time.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const timers = new WeakMap();
+      let lastMessage = '';
+
+      function legacyCopy(text) {
+        const previousFocus = document.activeElement;
+        const field = Object.assign(document.createElement('textarea'), { value: text });
+        field.setAttribute('readonly', '');
+        field.style.cssText = 'position:fixed;inset-block-start:0;opacity:0';
+        document.body.append(field);
+        field.select();
+        try {
+          return document.execCommand('copy');
+        } finally {
+          field.remove();
+          previousFocus?.focus({ preventScroll: true });
+        }
+      }
+
+      function report(button, ok) {
+        const tip = button.nextElementSibling;
+        const label = button.querySelector('.copy-label');
+        clearTimeout(timers.get(button));
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+
+        let message = ok ? 'Copied!' : 'Copy failed';
+        if (message === lastMessage) message += '\u00A0';
+        lastMessage = message;
+
+        tip.textContent = '';
+        void button.offsetWidth;
+        button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+        if (label) label.textContent = ok ? 'Copied!' : 'Copy failed';
+        requestAnimationFrame(() => {
+          tip.textContent = message;
+        });
+
+        timers.set(button, setTimeout(() => {
+          button.removeAttribute('data-copied');
+          button.removeAttribute('data-failed');
+          if (label) label.textContent = 'Copy Prompt';
+          tip.textContent = '';
+        }, 2000));
+      }
+
+      async function writeClipboard(text) {
+        if (!text) return false;
+        try {
+          if (!navigator.clipboard?.writeText) throw new Error('Clipboard API unavailable');
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {
+          return legacyCopy(text);
+        }
+      }
+
+      async function copy(button, target) {
+        const text = target.matches('input, textarea')
+          ? target.value
+          : target.textContent.trim();
+        if (!text) return;
+        report(button, await writeClipboard(text));
+      }
+
+      document.addEventListener('click', async (event) => {
+        const chip = event.target.closest('.starter-chip[data-copy-text]');
+        if (!chip) return;
+        const ok = await writeClipboard(chip.getAttribute('data-copy-text'));
+        if (!ok) return;
+        const tag = chip.querySelector('.starter-chip-tag');
+        clearTimeout(timers.get(chip));
+        chip.setAttribute('data-copied', '');
+        if (tag) tag.textContent = 'Copied!';
+        timers.set(chip, setTimeout(() => {
+          chip.removeAttribute('data-copied');
+          if (tag) tag.textContent = 'Copy';
+        }, 1800));
+      });
+
+      if ('CommandEvent' in window) {
+        document.addEventListener('command', (event) => {
+          if (event.command === '--copy') {
+            copy(event.source, event.target);
+          }
+        }, true);
+      } else {
+        document.addEventListener('click', (event) => {
+          if (event.defaultPrevented) return;
+          const button = event.target.closest('button[command="--copy"]');
+          if (!button) return;
+          const target = document.getElementById(button.getAttribute('commandfor'));
+          if (target) copy(button, target);
+        });
+      }
+
+      document.addEventListener('click', (event) => {
+        const tracked = event.target.closest('[data-track]');
+        if (!tracked || !window.goatcounter?.count) return;
+        window.goatcounter.count({
+          path: tracked.getAttribute('data-track'),
+          title: tracked.textContent.trim(),
+          event: true,
+        });
+      });
+    })();
+  </script>
+  <script
+    data-goatcounter="https://tt-bro.goatcounter.com/count"
+    async
+    src="//gc.zgo.at/count.js"
+  ></script>
+</body>
+</html>
